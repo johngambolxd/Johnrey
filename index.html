@@ -104,7 +104,7 @@
 
     .intro {
       position: absolute;
-      inset: 12% auto auto 50%;
+      inset: 14% auto auto 50%;
       z-index: 6;
       width: min(88vw, 430px);
       transform: translate(-50%, -50%);
@@ -211,7 +211,7 @@
     .scene.is-opening .envelope__letter { transform: translateY(-112px); }
     .scene.is-open .envelope { opacity: 0; transform: translateY(32px) scale(.94); pointer-events: none; transition: opacity .55s ease, transform .7s ease; }
     @media (max-width: 580px) {
-      .intro { top: 46%; }
+      .intro { top: 85px; transform: translateX(-50%); }
       .intro h1 { font-size: clamp(28px, 8vw, 36px); }
       .intro__note { margin: 8px auto 10px; font-size: 13px; }
       .envelope { height: 190px; margin-top: 12px; }
